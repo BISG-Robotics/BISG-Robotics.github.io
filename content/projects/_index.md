@@ -1,5 +1,5 @@
 ---
-title: Latest News
+title: Latest Projects
 
 # Listing view
 view: compact
