@@ -1,5 +1,5 @@
 ---
-title: Recent & Upcoming Events
+title: Research Topics
 
 # Listing view
 view: compact

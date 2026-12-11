@@ -16,3 +16,6 @@ The project brings together universities, universities of applied sciences, deve
 The outcomes of the project include a national generative AI roadmap for manufacturing, validated pilot cases, scientific ublications, and a long-term collaboration framework aligned with the Sustainable Industry X (SIX) initiative and European Digital Innovation Hub (EDIH) principles.
 
 The SIX ManuGenius project unites the research expertise of TAMK, TAU, JAMK, Savonia, Oulu University, Elinkeino-liikenne- ja ympäristökeskus, SeAMK, Into Seinäjoki and Business Tampere to build a comprehensive research and support framework for adopting generative AI in manufacturing SMEs. The project combines fundamental research on how generative AI works and where its limitations lie with applied research that helps companies implement AI solutions in practice. At the university of Oulu, the following research units participate: UBICOMP, BISG, and Industrial Engineering and Management.
+
+See more information:
+https://www.oulu.fi/en/projects/six-manugenius 
